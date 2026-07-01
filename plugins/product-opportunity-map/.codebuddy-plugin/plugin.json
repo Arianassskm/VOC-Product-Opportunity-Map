@@ -1,0 +1,21 @@
+{
+  "name": "product-opportunity-map",
+  "version": "1.0.0",
+  "description": "Synthesize VOC pipeline outputs into a product opportunity map, quadrant positioning, P0-P3 priority, and action list. 产品机会地图：综合前六步 VOC 分析产出，生成四象限机会地图与优先级。",
+  "author": {
+    "name": "Arianassskm",
+    "url": "https://github.com/Arianassskm"
+  },
+  "homepage": "https://github.com/Arianassskm/VOC-Product-Opportunity-Map",
+  "repository": "https://github.com/Arianassskm/VOC-Product-Opportunity-Map",
+  "license": "MIT",
+  "keywords": [
+    "voc",
+    "opportunity-map",
+    "产品机会地图",
+    "四象限",
+    "P0机会",
+    "workbuddy",
+    "customer-feedback"
+  ]
+}

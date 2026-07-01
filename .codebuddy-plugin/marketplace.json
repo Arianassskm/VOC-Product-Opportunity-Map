@@ -1,0 +1,34 @@
+{
+  "name": "product-opportunity-map",
+  "description": "产品机会地图 / Product Opportunity Map WorkBuddy/CodeBuddy marketplace. 独立 WorkBuddy 技能市场项目。",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Arianassskm",
+    "url": "https://github.com/Arianassskm"
+  },
+  "plugins": [
+    {
+      "name": "product-opportunity-map",
+      "source": "./plugins/product-opportunity-map",
+      "description": "Synthesize VOC pipeline outputs into a product opportunity map, quadrant positioning, P0-P3 priority, and action list. 产品机会地图：综合前六步 VOC 分析产出，生成四象限机会地图与优先级。",
+      "version": "1.0.0",
+      "author": {
+        "name": "Arianassskm",
+        "url": "https://github.com/Arianassskm"
+      },
+      "homepage": "https://github.com/Arianassskm/VOC-Product-Opportunity-Map",
+      "repository": "https://github.com/Arianassskm/VOC-Product-Opportunity-Map",
+      "license": "MIT",
+      "keywords": [
+        "voc",
+        "opportunity-map",
+        "产品机会地图",
+        "四象限",
+        "P0机会",
+        "workbuddy",
+        "customer-feedback"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
